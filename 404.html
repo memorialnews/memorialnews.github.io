@@ -72,6 +72,31 @@ img#wpstats{display:none}
 <script id="jquery-migrate-js" src="https://memorialnews.github.io/memorialnews/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
 
 <style type="text/css" id="breadcrumb-trail-css">.trail-items li:not(:last-child):after {content: "/";}</style>
+<style id="wp-custom-css">
+.post-navigation,
+.nav-links,
+.nav-previous,
+.nav-next {
+    display: none !important;
+}
+
+.related-posts,
+.related-posts-section,
+.related-post,
+.related-post-carousel,
+.related-articles,
+.post-related,
+#related-posts {
+    display: none !important;
+}
+
+article, .post, .single-post, .entry-header, .entry-title, .entry-summary {
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+</style>
 </head>
 
 <body data-pagefind-ignore="all" class="error404 wp-embed-responsive wp-theme-hourly-news hfeed artify-hourly-news light-theme right-sidebar">
